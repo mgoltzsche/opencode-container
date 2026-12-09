@@ -1,7 +1,7 @@
 FROM ghcr.io/mgoltzsche/podman:6.2.1-minimal AS podman
 
 
-FROM ghcr.io/anomalyco/opencode:2.5.0
+FROM ghcr.io/anomalyco/opencode:2.5.1
 
 # Install tools
 RUN apk add --update --no-cache shadow-uidmap nftables \
